@@ -1,3 +1,3 @@
-# This is my first portfolio ( https://farhan-portfolio-three.vercel.app/#home )
+[# This is my first portfolio (https://portfolio-alpha-three-54.vercel.app/)]
 <br>
-Author - Farhan
+Author - Gulam Ali
